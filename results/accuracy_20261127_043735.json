@@ -1,0 +1,46 @@
+{
+  "created_at": "2026-11-27T04:37:35",
+  "dataset": "wikitext-2-raw-v1 test split, first 100 lines",
+  "num_tokens": 2000,
+  "window": 512,
+  "stride": 256,
+  "speed_and_memory_from": "run_20261126_230450.json",
+  "results": [
+    {
+      "config": "hf_fp32",
+      "perplexity": 7.869608634431035,
+      "notes": "hf_transformers, fp32",
+      "scored_tokens": 2000,
+      "seconds": 102.59162610000931,
+      "memory_mb": 4653.86328125,
+      "tokens_per_sec": 4.356714515620358
+    },
+    {
+      "config": "hf_int8",
+      "perplexity": 56.055487100897835,
+      "notes": "hf_transformers, int8",
+      "scored_tokens": 2000,
+      "seconds": 65.818368799999,
+      "memory_mb": 2252.71484375,
+      "tokens_per_sec": 4.3013559924276565
+    },
+    {
+      "config": "gguf_q8_0",
+      "perplexity": 7.868600655348621,
+      "notes": "llama_cpp, q8_0; scored on the same token ids as the HF configs (llama.cpp's own tokenizer would split this text slightly differently)",
+      "scored_tokens": 2000,
+      "seconds": 52.681299200005014,
+      "memory_mb": 1279.68359375,
+      "tokens_per_sec": 13.430693834372915
+    },
+    {
+      "config": "gguf_q4_k_m",
+      "perplexity": 8.277696985868612,
+      "notes": "llama_cpp, q4_k_m; scored on the same token ids as the HF configs (llama.cpp's own tokenizer would split this text slightly differently)",
+      "scored_tokens": 2000,
+      "seconds": 27.909868100003223,
+      "memory_mb": 807.61328125,
+      "tokens_per_sec": 18.649942475354003
+    }
+  ]
+}

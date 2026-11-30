@@ -1,0 +1,15 @@
+# Exact versions this project was tested with (Python 3.13, Windows 11, CPU only).
+torch==2.15.0
+transformers==5.24.1
+tokenizers==0.23.3
+huggingface_hub==2.4.0
+langchain-core==1.8.5
+psutil==7.2.2
+streamlit==1.67.0
+plotly==7.2.0
+pandas==3.1.1
+# llama-cpp-python is on PyPI only as source code. On a machine without a C++ compiler, add
+#   --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+# to the pip install command to get the project's official prebuilt CPU wheel instead.
+llama-cpp-python==0.3.36
+# vLLM is installed inside the Colab notebook, not here — see notebooks/vllm_benchmark_colab.ipynb

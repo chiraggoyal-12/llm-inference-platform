@@ -1,0 +1,28 @@
+# Model files are several GB, so they are downloaded with download_models.py and never committed.
+models/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+build/
+dist/
+
+# Partial benchmark output
+results/_parts/
+
+# Secrets, logs, IDE, OS
+.env
+.env.*
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

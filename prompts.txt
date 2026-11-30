@@ -1,0 +1,20 @@
+What is the capital of France?
+Name three primary colors.
+What does a CPU do?
+Give me a synonym for happy.
+Why is the sky blue?
+What is 12 times 12?
+Define the word photosynthesis.
+Explain in simple terms what a neural network is and give one everyday example of where it is used.
+Write a short, friendly email to a coworker asking if they are free for lunch on Friday.
+List four tips for staying focused while studying for an exam at home.
+What is the difference between a virus and a bacterium? Keep the answer short.
+Describe how a refrigerator keeps food cold, as if you were explaining it to a ten year old.
+Suggest a name for a small coffee shop that also sells used books, and explain why the name fits.
+Summarize the plot of a story where a lost dog finds its way home across a big city.
+I am planning a weekend trip to the mountains with two friends. We like hiking, we do not have a car, and our budget is small. We will leave on Friday evening and come back on Sunday night. Give me a simple plan for the trip, including what to pack, how to get there, and one backup plan if it rains.
+Here is a short paragraph: "The city council met on Tuesday to discuss the new bike lanes on Main Street. Some shop owners worried that losing parking spaces would hurt their business, while cyclists said the lanes would make the street safer and bring more customers on foot. The council agreed to run a six month trial and collect data before making a final decision." Summarize this paragraph in two sentences and say which side you think has the stronger argument.
+A student wrote this function description: "The function takes a list of numbers, removes any duplicates, sorts the remaining numbers from smallest to largest, and then returns only the numbers that are greater than the average of the list." Rewrite this description as clear step by step instructions that a beginner programmer could follow, and point out one edge case they should test.
+You are helping a small bakery write a description for its website. The bakery has been open for fifteen years, is run by a mother and daughter, bakes everything fresh every morning, is known for sourdough bread and cinnamon rolls, and offers a ten percent discount to students. Write a warm, short "About us" paragraph using these facts.
+Compare learning a new language with an app versus taking a class with a teacher. Consider cost, flexibility, motivation, speaking practice, and feedback on mistakes. Finish with a recommendation for a busy adult who has only twenty minutes a day.
+Read these customer reviews of a laptop and tell me the main complaint and the main compliment: "Battery lasts all day, which is great for travel." "The keyboard feels cheap and the keys rattle." "Super light and the screen is bright." "Keys started sticking after two months." "Fast enough for work and video calls, and the battery is excellent."
